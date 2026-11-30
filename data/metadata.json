@@ -1,0 +1,28 @@
+{
+    "ticker_source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
+    "price_source": "Yahoo Finance via yfinance",
+    "ticker_retrieved_utc": "2026-11-29 10:17 UTC",
+    "price_retrieved_utc": "2026-11-29 10:20 UTC",
+    "study_start": "2021-01-01",
+    "study_end_exclusive": "2025-01-01",
+    "price_snapshot": "data/sp500_data.pkl.gz",
+    "tickers_requested": 503,
+    "tickers_with_price_data": 498,
+    "failed_tickers": [
+        "FDXF",
+        "HONA",
+        "Q",
+        "SNDK",
+        "VYLR"
+    ],
+    "trading_days": 1005,
+    "package_versions": {
+        "python": "3.13.18",
+        "pandas": "2.2.3",
+        "numpy": "2.4.6",
+        "yfinance": "0.2.66",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.16.3",
+        "matplotlib": "3.10.0"
+    }
+}

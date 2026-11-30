@@ -1,0 +1,6 @@
+Share,Stage,Reason,Yahoo_message,Security,Date added
+FDXF,1.1 acquisition,No historical prices after retry,"YFPricesMissingError('$FDXF: possibly delisted; no price data found  (1d 2021-01-01 -> 2025-01-01) (Yahoo error = ""Data doesn\'t exist for startDate =",FedEx Freight,2026-06-01
+HONA,1.1 acquisition,No historical prices after retry,"YFPricesMissingError('$HONA: possibly delisted; no price data found  (1d 2021-01-01 -> 2025-01-01) (Yahoo error = ""Data doesn\'t exist for startDate =",Honeywell Aerospace,2026-06-29
+Q,1.1 acquisition,No historical prices after retry,"YFPricesMissingError('$Q: possibly delisted; no price data found  (1d 2021-01-01 -> 2025-01-01) (Yahoo error = ""Data doesn\'t exist for startDate = 16",Qnity Electronics,2025-11-03
+SNDK,1.1 acquisition,No historical prices after retry,"YFPricesMissingError('$SNDK: possibly delisted; no price data found  (1d 2021-01-01 -> 2025-01-01) (Yahoo error = ""Data doesn\'t exist for startDate =",Sandisk,2025-11-28
+VYLR,1.1 acquisition,No historical prices after retry,"YFPricesMissingError('$VYLR: possibly delisted; no price data found  (1d 2021-01-01 -> 2025-01-01) (Yahoo error = ""Data doesn\'t exist for startDate =",Vylor,2026-10-01

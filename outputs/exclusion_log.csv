@@ -1,0 +1,18 @@
+Share,Stage,Reason,Yahoo_message,Category,Security,GICS Sector,Date added
+FDXF,1.1 acquisition,No historical prices after retry,"YFPricesMissingError('$FDXF: possibly delisted; no price data found  (1d 2021-01-01 -> 2025-01-01) (Yahoo error = ""Data doesn\'t exist for startDate =",No data,FedEx Freight,Industrials,2026-06-01
+HONA,1.1 acquisition,No historical prices after retry,"YFPricesMissingError('$HONA: possibly delisted; no price data found  (1d 2021-01-01 -> 2025-01-01) (Yahoo error = ""Data doesn\'t exist for startDate =",No data,Honeywell Aerospace,Industrials,2026-06-29
+Q,1.1 acquisition,No historical prices after retry,"YFPricesMissingError('$Q: possibly delisted; no price data found  (1d 2021-01-01 -> 2025-01-01) (Yahoo error = ""Data doesn\'t exist for startDate = 16",No data,Qnity Electronics,Information Technology,2025-11-03
+SNDK,1.1 acquisition,No historical prices after retry,"YFPricesMissingError('$SNDK: possibly delisted; no price data found  (1d 2021-01-01 -> 2025-01-01) (Yahoo error = ""Data doesn\'t exist for startDate =",No data,Sandisk,Information Technology,2025-11-28
+VYLR,1.1 acquisition,No historical prices after retry,"YFPricesMissingError('$VYLR: possibly delisted; no price data found  (1d 2021-01-01 -> 2025-01-01) (Yahoo error = ""Data doesn\'t exist for startDate =",No data,Vylor,Consumer Staples,2026-10-01
+APP,1.2 validation,"Incomplete history: first price 2021-04-15, 70 missing days",,Incomplete history,AppLovin,Communication Services,2025-09-22
+COIN,1.2 validation,"Incomplete history: first price 2021-04-14, 69 missing days",,Incomplete history,Coinbase,Financials,2025-05-19
+CEG,1.2 validation,"Incomplete history: first price 2022-01-19, 263 missing days",,Incomplete history,Constellation Energy,Utilities,2022-02-02
+EXE,1.2 validation,"Incomplete history: first price 2021-02-10, 26 missing days",,Incomplete history,Expand Energy,Energy,2025-03-24
+FERG,1.2 validation,"Zero-volume day with unchanged Close: 27 stale days, 27 total zero-volume days",,Stale prices,Ferguson Enterprises,Industrials,2026-08-05
+GEHC,1.2 validation,"Incomplete history: first price 2022-12-15, 492 missing days",,Incomplete history,GE HealthCare,Health Care,2023-01-04
+GEV,1.2 validation,"Incomplete history: first price 2024-03-27, 812 missing days",,Incomplete history,GE Vernova,Industrials,2024-04-02
+RDDT,1.2 validation,"Incomplete history: first price 2024-03-21, 808 missing days",,Incomplete history,Reddit,Communication Services,2026-08-18
+HOOD,1.2 validation,"Incomplete history: first price 2021-07-29, 143 missing days",,Incomplete history,Robinhood Markets,Financials,2025-09-22
+SW,1.2 validation,"Zero-volume day with unchanged Close: 424 stale days, 424 total zero-volume days",,Stale prices,Smurfit Westrock,Materials,2024-07-08
+SOLV,1.2 validation,"Incomplete history: first price 2024-03-26, 811 missing days",,Incomplete history,Solventum,Health Care,2024-04-01
+VLTO,1.2 validation,"Incomplete history: first price 2023-10-04, 692 missing days",,Incomplete history,Veralto,Industrials,2023-10-02

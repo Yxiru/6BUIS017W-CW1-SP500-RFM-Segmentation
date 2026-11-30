@@ -1,0 +1,487 @@
+Share,Last_Event_Date,Recency,Frequency,Monetary,Security,GICS Sector
+MMM,2024-12-20,11,4,25991458733.34198,3M,Industrials
+AOS,2024-12-20,11,2,4748980279.602051,A. O. Smith,Industrials
+ABT,2024-12-20,11,1,35230272606.274414,Abbott Laboratories,Health Care
+ABBV,2024-12-20,11,3,68370537641.66107,AbbVie,Health Care
+ACN,2024-12-20,11,2,51994299403.115845,Accenture,Information Technology
+ADBE,2024-12-13,18,3,103040269771.71326,Adobe Inc.,Information Technology
+AMD,2024-12-13,18,4,313165909793.8118,Advanced Micro Devices,Information Technology
+AES,2024-11-07,54,3,11195779304.460907,AES Corporation,Utilities
+AFL,2024-12-20,11,2,13284556947.324371,Aflac,Financials
+A,2024-12-20,11,2,14001795716.048431,Agilent Technologies,Health Care
+APD,2024-10-07,85,1,26622608690.29541,Air Products,Materials
+ABNB,2024-12-20,11,3,36528503216.287994,Airbnb,Consumer Discretionary
+AKAM,2024-11-08,53,1,10323392843.714142,Akamai Technologies,Information Technology
+ALB,2024-12-20,11,2,13131025900.260925,Albemarle Corporation,Materials
+ARE,2024-12-20,11,1,8493121422.43042,Alexandria Real Estate Equities,Real Estate
+ALGN,2024-12-20,11,4,10676625464.918518,Align Technology,Health Care
+ALLE,2024-12-20,11,2,7110591516.409302,Allegion,Industrials
+LNT,2024-11-01,60,2,5708137455.085373,Alliant Energy,Utilities
+ALL,2024-11-25,36,3,17434333142.13257,Allstate,Financials
+GOOGL,2024-12-11,20,5,294380218756.015,Alphabet Inc. (Class A),Communication Services
+GOOG,2024-12-20,11,5,202824497427.1576,Alphabet Inc. (Class C),Communication Services
+MO,2024-12-20,11,2,24540501400.627136,Altria,Consumer Staples
+AMZN,2024-12-20,11,5,468177023567.27905,Amazon,Consumer Discretionary
+AMCR,2024-12-20,11,6,7685900649.176102,Amcor,Materials
+AEE,2024-12-20,11,4,7567404766.717529,Ameren,Utilities
+AEP,2024-12-20,11,4,15967180497.969818,American Electric Power,Utilities
+AXP,2024-12-20,11,3,44374822822.87598,American Express,Financials
+AIG,2024-12-20,11,3,17931374710.53543,American International Group,Financials
+AMT,2024-12-20,11,3,29765192677.708435,American Tower,Real Estate
+AWK,2024-12-20,11,3,9116074106.317902,American Water Works,Utilities
+AMP,2024-12-20,11,2,14699905900.152588,Ameriprise Financial,Financials
+AME,2024-12-20,11,3,12779598022.207642,Ametek,Industrials
+AMGN,2024-12-20,11,4,56550891325.45471,Amgen,Health Care
+APH,2024-10-15,77,1,27785990259.062195,Amphenol,Information Technology
+ADI,2024-11-25,36,1,38499175139.34021,Analog Devices,Information Technology
+AON,2024-12-09,22,3,22802563893.71338,Aon plc,Financials
+APA,2024-12-20,11,3,8717339870.625877,APA Corporation,Energy
+APO,2024-12-20,11,3,53007477274.002075,Apollo Global Management,Financials
+AAPL,2024-12-20,11,2,623303377706.5842,Apple Inc.,Information Technology
+AMAT,2024-12-20,11,3,71329539774.95575,Applied Materials,Information Technology
+APTV,2024-12-20,11,2,14044944357.625198,Aptiv,Consumer Discretionary
+ACGL,2024-12-20,11,4,11962126254.954529,Arch Capital Group,Financials
+ADM,2024-12-20,11,3,9529780383.497238,Archer Daniels Midland,Consumer Staples
+ARES,2024-12-20,11,4,13120051251.803589,Ares Management,Financials
+ANET,2024-11-08,53,3,46145684369.1452,Arista Networks,Information Technology
+AJG,2024-12-27,4,6,28243041454.397583,Arthur J. Gallagher & Co.,Financials
+AIZ,2024-12-20,11,4,4478564812.6297,Assurant,Financials
+T,2024-12-20,11,4,45928776791.57066,AT&T,Communication Services
+ATO,2024-12-20,11,2,6862328628.384399,Atmos Energy,Utilities
+ADSK,2024-12-20,11,3,25523671995.74585,Autodesk,Information Technology
+ADP,2024-12-20,11,1,30011156834.231567,Automatic Data Processing,Industrials
+AZO,2024-09-24,98,0,24823919365.722656,AutoZone,Consumer Discretionary
+AVY,2024-12-20,11,4,6485253652.789307,Avery Dennison,Materials
+AXON,2024-12-20,11,4,31285771983.337402,Axon Enterprise,Industrials
+BKR,2024-12-20,11,2,14888862227.931595,Baker Hughes,Energy
+BALL,2024-12-20,11,3,7033485765.356445,Ball Corporation,Materials
+BAC,2024-12-20,11,2,90632306684.00612,Bank of America,Financials
+BAX,2024-12-20,11,3,8206262713.314438,Baxter International,Health Care
+BDX,2024-11-08,53,3,23420929385.260956,Becton Dickinson,Health Care
+BRK-B,2024-12-20,11,1,107077875125.81177,Berkshire Hathaway,Financials
+BBY,2024-11-26,35,3,16468803648.530579,Best Buy,Consumer Discretionary
+TECH,2024-12-20,11,4,3888010688.7565613,Bio-Techne,Health Care
+BIIB,2024-12-20,11,2,15043892446.48285,Biogen,Health Care
+BLK,2024-12-20,11,4,40146535062.786865,BlackRock,Financials
+BX,2024-12-20,11,5,35382471290.11383,Blackstone Inc.,Financials
+XYZ,2024-11-12,49,5,40524062914.50882,"Block, Inc.",Financials
+BE,2024-11-18,43,6,9729464332.207394,Bloom Energy,Industrials
+BNY,2024-12-20,11,2,17698993424.461365,BNY Mellon,Financials
+BA,2024-12-20,11,5,127686289261.00159,Boeing,Industrials
+BKNG,2024-12-20,11,4,63249422396.58356,Booking Holdings,Consumer Discretionary
+BSX,2024-12-20,11,2,30485566491.20865,Boston Scientific,Health Care
+BMY,2024-12-20,11,3,35610038039.84451,Bristol Myers Squibb,Health Care
+AVGO,2024-12-20,11,6,334038821375.3952,Broadcom,Information Technology
+BR,2024-12-20,11,1,6321436160.820007,Broadridge Financial Solutions,Industrials
+BRO,2024-12-20,11,2,8347220842.556763,Brown & Brown,Financials
+BF-B,2024-12-05,26,3,6102679843.695068,Brown–Forman,Consumer Staples
+BG,2024-12-20,11,3,9882942906.259155,Bunge Global,Consumer Staples
+BXP,2024-12-20,11,4,5741658445.274353,"BXP, Inc.",Real Estate
+CHRW,2024-12-12,19,3,7560585883.8974,C.H. Robinson,Industrials
+CDNS,2024-10-29,63,2,32012273712.150574,Cadence Design Systems,Information Technology
+CPT,2024-12-20,11,3,5603426641.404724,Camden Property Trust,Real Estate
+COF,2024-11-06,55,2,30361338966.757202,Capital One,Financials
+CAH,2024-12-20,11,4,14784384000.527954,Cardinal Health,Health Care
+CCL,2024-12-20,11,2,32492387196.756554,Carnival Corporation,Consumer Discretionary
+CARR,2024-12-20,11,3,19654848533.340454,Carrier Global,Industrials
+CVNA,2024-11-25,36,3,38365185912.311554,Carvana,Consumer Discretionary
+CASY,2024-12-20,11,3,5497593642.782593,Casey's,Consumer Staples
+CAT,2024-12-20,11,2,48420113950.44861,Caterpillar Inc.,Industrials
+CBOE,2024-12-20,11,4,11853509289.555359,Cboe Global Markets,Financials
+CBRE,2024-12-20,11,4,15134799825.24643,CBRE Group,Real Estate
+CDW,2024-10-31,61,3,14767513450.976562,CDW Corporation,Information Technology
+COR,2024-09-20,102,0,17599812739.31122,Cencora,Health Care
+CNC,2024-12-20,11,5,23494279598.63205,Centene Corporation,Health Care
+CNP,2024-12-20,11,2,9189949412.898636,CenterPoint Energy,Utilities
+CF,2024-12-20,11,3,8685459291.788483,CF Industries,Materials
+CRL,2024-12-20,11,2,7827339191.438293,Charles River Laboratories,Health Care
+SCHW,2024-11-06,55,2,35865970924.40033,Charles Schwab Corporation,Financials
+CHTR,2024-12-20,11,3,25584085900.27771,Charter Communications,Communication Services
+CVX,2024-12-20,11,1,70626592513.58948,Chevron Corporation,Energy
+CMG,2024-11-01,60,3,32664764777.783966,Chipotle Mexican Grill,Consumer Discretionary
+CB,2024-09-20,102,0,25234724395.828247,Chubb Limited,Financials
+CHD,2024-12-20,11,4,9266361778.141785,Church & Dwight,Consumer Staples
+CIEN,2024-12-13,18,3,8936409122.798538,Ciena,Information Technology
+CI,2024-12-18,13,8,37895044681.62842,Cigna,Health Care
+CINF,2024-12-20,11,3,5098262138.725281,Cincinnati Financial,Financials
+CTAS,2024-12-20,11,6,20422982854.9469,Cintas,Industrials
+CSCO,2024-12-20,11,3,64666413883.06847,Cisco,Information Technology
+C,2024-12-20,11,3,54968506047.12677,Citigroup,Financials
+CFG,2024-12-20,11,4,11405645719.532776,Citizens Financial Group,Financials
+CLX,2024-12-20,11,4,11335703343.82782,Clorox,Consumer Staples
+CME,2024-12-04,27,2,27042943050.834656,CME Group,Financials
+CMS,2024-12-16,15,3,8698787395.024872,CMS Energy,Utilities
+KO,2024-12-20,11,3,62694422242.23137,Coca-Cola Company (The),Consumer Staples
+CTSH,2024-12-20,11,3,14561941312.9776,Cognizant,Information Technology
+COHR,2024-12-20,11,3,14436288025.15564,Coherent Corp.,Information Technology
+CL,2024-12-20,11,2,25368889392.68036,Colgate-Palmolive,Consumer Staples
+CMCSA,2024-12-20,11,3,47430829138.17149,Comcast,Communication Services
+FIX,2024-10-28,64,2,8597492433.752441,Comfort Systems USA,Industrials
+COP,2024-12-20,11,4,42013098505.589294,ConocoPhillips,Energy
+ED,2024-12-20,11,4,12785738520.792389,Consolidated Edison,Utilities
+STZ,2024-12-20,11,3,19959079929.64325,Constellation Brands,Consumer Staples
+COO,2024-12-06,25,5,8036868656.838226,Cooper Companies (The),Health Care
+CPRT,2024-12-20,11,5,14429972594.359589,Copart,Industrials
+GLW,2024-12-20,11,3,12697029326.19667,Corning Inc.,Information Technology
+CPAY,2024-12-20,11,3,10250326882.803345,Corpay,Financials
+CSGP,2024-12-20,11,3,12956474876.02539,CoStar Group,Real Estate
+COST,2024-12-20,11,2,105767948279.44946,Costco,Consumer Staples
+CRH,2024-11-06,55,1,20847810300.133514,CRH plc,Materials
+CRWD,2024-11-27,34,2,72463639811.70349,CrowdStrike,Information Technology
+CCI,2024-12-20,11,4,17832161732.75299,Crown Castle,Real Estate
+CSX,2024-11-06,55,2,24363263164.54048,CSX Corporation,Industrials
+CMI,2024-12-20,11,4,13098356166.25061,Cummins,Industrials
+CVS,2024-12-18,13,5,44834176920.56122,CVS Health,Health Care
+DHR,2024-12-20,11,4,42891596933.62427,Danaher Corporation,Health Care
+DRI,2024-12-20,11,4,12866047142.030334,Darden Restaurants,Consumer Discretionary
+DDOG,2024-11-22,39,3,38447126004.45709,Datadog,Information Technology
+DVA,2024-12-20,11,3,7302311340.492249,DaVita,Health Care
+DECK,2024-12-20,11,4,20775488688.456726,Deckers Brands,Consumer Discretionary
+DE,2024-11-25,36,2,30065719401.000977,Deere & Company,Industrials
+DELL,2024-11-27,34,3,56650592449.22333,Dell Technologies,Information Technology
+DAL,2024-12-20,11,2,28258178516.771317,Delta Air Lines,Industrials
+DVN,2024-12-20,11,3,21001562298.68641,Devon Energy,Energy
+DXCM,2024-12-20,11,3,17816291588.50479,Dexcom,Health Care
+FANG,2024-12-20,11,2,23721613285.209656,Diamondback Energy,Energy
+DLR,2024-12-20,11,5,21111928665.522766,Digital Realty,Real Estate
+DG,2024-12-05,26,1,19639993044.268036,Dollar General,Consumer Staples
+DLTR,2024-11-15,46,3,16658597193.547821,Dollar Tree,Consumer Staples
+D,2024-11-01,60,2,15352907392.868805,Dominion Energy,Utilities
+DPZ,2024-11-15,46,2,15333203167.471313,Domino's,Consumer Discretionary
+DASH,2024-12-20,11,3,28917510863.615417,DoorDash,Consumer Discretionary
+DOV,2024-12-20,11,3,9435331607.95288,Dover Corporation,Industrials
+DOW,2024-12-20,11,4,18956350158.688736,Dow Inc.,Materials
+DHI,2024-12-20,11,4,27288108124.32556,D. R. Horton,Consumer Discretionary
+DTE,2024-12-20,11,4,9817046201.49765,DTE Energy,Utilities
+DUK,2024-09-20,102,0,22747973082.878876,Duke Energy,Utilities
+DD,2024-12-20,11,3,9409489266.379631,DuPont,Industrials
+ETN,2024-12-20,11,3,38397072305.9021,Eaton Corporation,Industrials
+EBAY,2024-12-20,11,2,16362249285.321808,eBay Inc.,Consumer Discretionary
+ECHO,2024-12-20,11,5,2348329239.892578,EchoStar,Communication Services
+ECL,2024-12-20,11,2,15317117210.6781,Ecolab,Materials
+EIX,2024-12-20,11,2,10565604027.301788,Edison International,Utilities
+EW,2024-12-20,11,1,21639729268.801117,Edwards Lifesciences,Health Care
+ELV,2024-10-18,74,2,49014915980.02319,Elevance Health,Health Care
+EME,2024-12-20,11,3,10851525876.373291,Emcor,Industrials
+EMR,2024-12-20,11,3,21088805850.469208,Emerson Electric,Industrials
+ETR,2024-11-01,60,3,15050956758.599854,Entergy,Utilities
+EOG,2024-12-20,11,3,21929863494.213867,EOG Resources,Energy
+EQT,2024-11-25,36,3,17740557253.085327,EQT Corporation,Energy
+EFX,2024-11-19,42,4,15889669533.602905,Equifax,Industrials
+EQIX,2024-12-20,11,4,27292959823.24829,Equinix,Real Estate
+ERIE,2024-12-20,11,3,3890783124.267578,Erie Indemnity,Financials
+ESS,2024-12-20,11,2,6056310410.748291,Essex Property Trust,Real Estate
+EL,2024-11-01,60,3,21052589467.380142,Estée Lauder Companies (The),Consumer Staples
+EG,2024-11-25,36,6,9791460852.7771,Everest Group,Financials
+EVRG,2024-12-18,13,2,6714843876.451111,Evergy,Utilities
+P,2024-12-04,27,5,10253108822.010803,Everpure,Information Technology
+ES,2024-12-20,11,4,7759861191.431046,Eversource Energy,Utilities
+EXC,2024-12-20,11,2,14566617404.96025,Exelon,Utilities
+EXPE,2024-12-20,11,4,15334720124.909973,Expedia Group,Consumer Discretionary
+EXPD,2024-12-20,11,3,7858013815.055084,Expeditors International,Industrials
+EXR,2024-12-20,11,1,9179366817.085266,Extra Space Storage,Real Estate
+XOM,2024-12-20,11,2,101041378969.51447,ExxonMobil,Energy
+FFIV,2024-12-20,11,3,8188454743.873596,"F5, Inc.",Information Technology
+FDS,2024-12-20,11,4,7361952003.051758,FactSet,Financials
+FICO,2024-11-07,54,1,20131668332.104492,Fair Isaac,Information Technology
+FAST,2024-12-20,11,3,13343176303.831482,Fastenal,Industrials
+FRT,2024-12-20,11,3,4151518862.0368958,Federal Realty Investment Trust,Real Estate
+FDX,2024-12-20,11,3,27235800135.412766,FedEx,Industrials
+FIS,2024-12-20,11,4,16569086608.253479,Fidelity National Information Services,Financials
+FITB,2024-12-20,11,4,11651652880.53627,Fifth Third Bancorp,Financials
+FSLR,2024-11-06,55,4,33246206276.535034,First Solar,Information Technology
+FE,2024-12-20,11,3,6789875703.623581,FirstEnergy,Utilities
+FISV,2024-12-20,11,2,34172365785.90088,Fiserv,Financials
+FLEX,2024-11-22,39,5,9747950375.104523,Flex Ltd.,Information Technology
+F,2024-10-29,63,2,35163326460.139465,Ford Motor Company,Consumer Discretionary
+FTNT,2024-12-20,11,2,24646644203.388977,Fortinet,Information Technology
+FTV,2024-12-20,11,2,11851204751.001392,Fortive,Industrials
+FOXA,2024-12-20,11,7,9388144429.73404,Fox Corporation (Class A),Communication Services
+FOX,2024-12-20,11,4,2708141223.473358,Fox Corporation (Class B),Communication Services
+BEN,2024-12-20,11,4,5115950358.613014,Franklin Resources,Financials
+FCX,2024-09-26,96,0,28477701505.41916,Freeport-McMoRan,Materials
+GRMN,2024-12-20,11,3,10785266337.290955,Garmin,Consumer Discretionary
+IT,2024-12-20,11,4,11153607603.85437,Gartner,Information Technology
+GE,2024-11-25,36,3,49926372999.6048,GE Aerospace,Industrials
+GEN,2024-12-20,11,2,5815634094.192314,Gen Digital,Information Technology
+GNRC,2024-12-20,11,5,8531541663.423157,Generac,Industrials
+GD,2024-12-20,11,1,23224219453.54309,General Dynamics,Industrials
+GIS,2024-12-20,11,2,15463998085.578918,General Mills,Consumer Staples
+GM,2024-11-26,35,3,38495120366.94832,General Motors,Consumer Discretionary
+GPC,2024-12-20,11,5,10270732224.234009,Genuine Parts Company,Consumer Discretionary
+GILD,2024-12-20,11,2,35308149694.78302,Gilead Sciences,Health Care
+GPN,2024-10-30,62,1,13409591150.482178,Global Payments,Financials
+GL,2024-12-20,11,3,4332771129.476929,Globe Life,Financials
+GDDY,2024-11-25,36,2,13357820146.427917,GoDaddy,Information Technology
+GS,2024-12-20,11,3,70024374542.61475,Goldman Sachs,Financials
+HAL,2024-11-06,55,1,15907305119.899178,Halliburton,Energy
+HIG,2024-12-20,11,5,10884568357.587433,Hartford (The),Financials
+HAS,2024-12-20,11,2,6006864978.652191,Hasbro,Consumer Discretionary
+HCA,2024-11-06,55,3,30284442467.721558,HCA Healthcare,Health Care
+DOC,2024-12-20,11,5,6504913117.363358,Healthpeak Properties,Real Estate
+HSIC,2024-11-18,43,3,6703161757.262421,Henry Schein,Health Care
+HSY,2024-12-11,20,8,22735306811.305237,Hershey Company (The),Consumer Staples
+HPE,2024-12-20,11,3,16709045815.698242,Hewlett Packard Enterprise,Information Technology
+HLT,2024-12-20,11,1,19914692956.599426,Hilton Worldwide,Consumer Discretionary
+HD,2024-12-20,11,2,80071314620.20264,Home Depot (The),Consumer Discretionary
+HON,2024-12-16,15,6,59071537064.3577,Honeywell Technologies,Industrials
+HRL,2024-09-20,102,0,4373582820.583534,Hormel Foods,Consumer Staples
+HST,2024-12-20,11,3,7495492348.017502,Host Hotels & Resorts,Real Estate
+HWM,2024-12-20,11,3,15030619524.65744,Howmet Aerospace,Industrials
+HPQ,2024-11-27,34,2,15261154067.087936,HP Inc.,Information Technology
+HUBB,2024-12-20,11,2,10515841189.973358,Hubbell Incorporated,Industrials
+HUM,2024-12-20,11,4,33604683825.48523,Humana,Health Care
+HBAN,2024-12-20,11,3,14177888831.622505,Huntington Bancshares,Financials
+HII,2024-12-20,11,4,6770928504.640198,Huntington Ingalls Industries,Industrials
+IBM,2024-12-20,11,3,55627876956.35834,IBM,Information Technology
+IEX,2024-12-20,11,5,7161377262.521362,IDEX Corporation,Industrials
+IDXX,2024-10-31,61,3,16946940962.475586,Idexx Laboratories,Health Care
+ITW,2024-12-20,11,2,13329648649.552917,Illinois Tool Works,Industrials
+ILMN,2024-12-20,11,4,17616646176.020813,"Illumina, Inc.",Health Care
+INCY,2024-12-20,11,4,8623603438.046265,Incyte,Health Care
+IR,2024-12-20,11,1,11902153361.859894,Ingersoll Rand,Industrials
+PODD,2024-12-20,11,3,8361442380.026245,Insulet Corporation,Health Care
+INTC,2024-12-05,26,4,93421808542.16194,Intel,Information Technology
+IBKR,2024-12-20,11,4,10831959195.00885,Interactive Brokers,Financials
+ICE,2024-12-20,11,2,28419133351.820374,Intercontinental Exchange,Financials
+IFF,2024-12-20,11,4,7866979291.435242,International Flavors & Fragrances,Materials
+IP,2024-11-01,60,3,14205595695.360947,International Paper,Materials
+INTU,2024-11-06,55,1,59251966381.5979,Intuit,Information Technology
+ISRG,2024-12-20,11,2,41191737195.36438,Intuitive Surgical,Health Care
+IVZ,2024-12-20,11,1,3693969948.080635,Invesco,Financials
+INVH,2024-12-20,11,4,6597714947.919846,Invitation Homes,Real Estate
+IQV,2024-12-20,11,6,19375697973.957825,IQVIA,Health Care
+IRM,2024-12-20,11,4,10795356891.026306,Iron Mountain,Real Estate
+JBHT,2024-12-20,11,3,9374782290.92865,J.B. Hunt,Industrials
+JBL,2024-12-20,11,2,10139827435.127258,Jabil,Information Technology
+JKHY,2024-11-15,46,2,6090702694.876099,Jack Henry & Associates,Financials
+J,2024-12-20,11,3,6402236500.726761,Jacobs Solutions,Industrials
+JNJ,2024-12-20,11,1,68399613202.65503,Johnson & Johnson,Health Care
+JCI,2024-11-06,55,2,16542474691.999054,Johnson Controls,Industrials
+JPM,2024-12-20,11,3,121474364264.84375,JPMorgan Chase,Financials
+KDP,2024-12-20,11,4,22692973606.06861,Keurig Dr Pepper,Consumer Staples
+KEY,2024-12-20,11,2,10138161895.372581,KeyCorp,Financials
+KEYS,2024-12-20,11,5,11788257967.449951,Keysight Technologies,Information Technology
+KMB,2024-12-20,11,4,17444678804.43878,Kimberly-Clark,Consumer Staples
+KIM,2024-12-20,11,2,5638008556.157112,Kimco Realty,Real Estate
+KMI,2024-12-20,11,1,21316149501.988792,Kinder Morgan,Energy
+KKR,2024-12-20,11,2,28210636160.820007,KKR & Co.,Financials
+KLAC,2024-12-20,11,4,46015493928.993225,KLA Corporation,Information Technology
+KHC,2024-11-15,46,2,17957496647.50862,Kraft Heinz,Consumer Staples
+KR,2024-12-20,11,5,16894916321.525192,Kroger,Consumer Staples
+LHX,2024-12-17,14,3,12394199479.281616,L3Harris,Industrials
+LH,2024-12-20,11,5,8156168337.277222,Labcorp,Health Care
+LRCX,2024-12-20,11,2,54331133089.1037,Lam Research,Information Technology
+LVS,2024-12-18,13,1,15482181689.682007,Las Vegas Sands,Consumer Discretionary
+LDOS,2024-12-20,11,5,12696339135.661316,Leidos,Industrials
+LEN,2024-12-20,11,5,21855503578.88942,Lennar,Consumer Discretionary
+LII,2024-12-20,11,5,14394859051.00708,Lennox International,Industrials
+LLY,2024-12-20,11,4,183982101509.31396,Lilly (Eli),Health Care
+LIN,2024-12-20,11,2,53987658374.261475,Linde plc,Materials
+LYV,2024-11-12,49,3,17624097536.85074,Live Nation Entertainment,Communication Services
+LMT,2024-12-20,11,3,37852589046.78345,Lockheed Martin,Industrials
+L,2024-12-20,11,2,3708509980.822754,Loews Corporation,Financials
+LOW,2024-12-20,11,2,37001008772.40753,Lowe's,Consumer Discretionary
+LULU,2024-12-06,25,3,40192115576.9928,Lululemon Athletica,Consumer Discretionary
+LITE,2024-11-08,53,2,8253761532.015991,Lumentum,Information Technology
+LYB,2024-12-04,27,2,12909162559.864807,LyondellBasell,Materials
+MTB,2024-12-20,11,4,13621874341.46576,M&T Bank,Financials
+MPC,2024-12-20,11,1,22728021389.13269,Marathon Petroleum,Energy
+MAR,2024-12-20,11,1,20544349271.70105,Marriott International,Consumer Discretionary
+MRSH,2024-11-25,36,2,24545726362.937927,Marsh McLennan,Financials
+MLM,2024-12-20,11,3,14735291447.650146,Martin Marietta Materials,Materials
+MRVL,2024-12-13,18,5,77283572531.93054,Marvell Technology,Information Technology
+MAS,2024-12-20,11,4,6883536594.5755005,Masco,Industrials
+MA,2024-12-20,11,2,77923004150.90027,Mastercard,Financials
+MKC,2024-10-01,91,0,7850361235.4019165,McCormick & Company,Consumer Staples
+MCD,2024-12-20,11,5,63101609286.56311,McDonald's,Consumer Discretionary
+MCK,2024-12-20,11,4,28415606315.374756,McKesson,Health Care
+MDT,2024-09-20,102,0,30158116344.25354,Medtronic,Health Care
+MRK,2024-12-20,11,2,68032671538.4552,Merck & Co.,Health Care
+META,2024-12-20,11,3,421910561847.47314,Meta Platforms,Communication Services
+MET,2024-12-20,11,4,16127374862.657166,MetLife,Financials
+MTD,2024-12-20,11,4,10279229969.934082,Mettler Toledo,Health Care
+MGM,2024-12-20,11,2,8730235752.66037,MGM Resorts,Consumer Discretionary
+MCHP,2024-12-20,11,2,29069971113.43994,Microchip Technology,Information Technology
+MU,2024-12-19,12,3,124568319524.48349,Micron Technology,Information Technology
+MSFT,2024-12-20,11,2,534898232235.43396,Microsoft,Information Technology
+MAA,2024-12-20,11,2,5934662445.962524,Mid-America Apartment Communities,Real Estate
+MRNA,2024-12-20,11,6,20686626475.40245,Moderna,Health Care
+MDLZ,2024-12-20,11,2,30166793960.73723,Mondelez International,Consumer Staples
+MPWR,2024-12-20,11,5,38186869910.424805,Monolithic Power Systems,Information Technology
+MNST,2024-12-20,11,2,17245860640.84778,Monster Beverage,Consumer Staples
+MCO,2024-12-20,11,1,18748167411.87439,Moody's Corporation,Financials
+MS,2024-12-20,11,3,49016168085.55145,Morgan Stanley,Financials
+MOS,2024-11-12,49,1,6605747580.690384,Mosaic Company (The),Materials
+MSI,2024-12-20,11,2,22979574655.789185,Motorola Solutions,Information Technology
+MSCI,2024-11-06,55,2,16408600779.656982,MSCI,Financials
+NDAQ,2024-12-20,11,2,12031861716.901398,"Nasdaq, Inc.",Financials
+NTAP,2024-11-25,36,3,12712336308.449554,NetApp,Information Technology
+NFLX,2024-10-18,74,2,162489031240.02838,Netflix,Communication Services
+NEM,2024-12-20,11,3,28895844715.501404,Newmont,Materials
+NWSA,2024-12-20,11,2,4069276252.716255,News Corp (Class A),Communication Services
+NWS,2024-12-20,11,3,1297482617.047882,News Corp (Class B),Communication Services
+NEE,2024-12-20,11,3,47773471828.61633,NextEra Energy,Utilities
+NKE,2024-12-20,11,2,52246237910.5423,"Nike, Inc.",Consumer Discretionary
+NI,2024-12-20,11,4,7450675888.291168,NiSource,Utilities
+NDSN,2024-12-20,11,5,4269035328.048706,Nordson Corporation,Industrials
+NSC,2024-12-20,11,4,18132785230.212402,Norfolk Southern,Industrials
+NTRS,2024-12-20,11,3,7798986148.94104,Northern Trust,Financials
+NOC,2024-11-25,36,3,21658038566.54663,Northrop Grumman,Industrials
+NCLH,2024-12-20,11,3,16171509154.216194,Norwegian Cruise Line Holdings,Consumer Discretionary
+NRG,2024-12-27,4,3,14281063475.829315,NRG Energy,Utilities
+NUE,2024-12-20,11,3,18293407663.13095,Nucor,Materials
+NVDA,2024-05-23,222,0,1825336654239.194,Nvidia,Information Technology
+NVR,2024-12-20,11,2,10785910078.857422,"NVR, Inc.",Consumer Discretionary
+NXPI,2024-12-20,11,2,31803957859.550476,NXP Semiconductors,Information Technology
+ORLY,2024-12-20,11,1,24216172412.96768,O'Reilly Automotive,Consumer Discretionary
+OXY,2024-12-20,11,3,34321455217.726517,Occidental Petroleum,Energy
+OKTA,2024-12-04,27,5,14438325013.310242,"Okta, Inc.",Information Technology
+ODFL,2024-12-20,11,3,17496607367.41333,Old Dominion,Industrials
+OMC,2024-12-20,11,5,11479364294.000244,Omnicom Group,Communication Services
+ON,2024-12-20,11,3,26506667417.547607,ON Semiconductor,Information Technology
+OKE,2024-12-20,11,2,18375306334.99832,Oneok,Energy
+ORCL,2024-12-10,21,4,81682611745.68481,Oracle Corporation,Information Technology
+OTIS,2024-12-20,11,1,11201617649.233246,Otis Worldwide,Industrials
+PCAR,2024-12-20,11,2,15657056436.773682,Paccar,Industrials
+PKG,2024-12-20,11,2,9133945995.58258,Packaging Corporation of America,Materials
+PLTR,2024-12-20,11,6,286911450774.72266,Palantir Technologies,Information Technology
+PANW,2024-12-20,11,4,56347150534.93652,Palo Alto Networks,Information Technology
+PH,2024-12-20,11,4,23608027500.738525,Parker Hannifin,Industrials
+PAYX,2024-12-20,11,5,14736232520.245361,Paychex,Industrials
+PYPL,2024-12-20,11,2,46511802860.819244,PayPal,Financials
+PNR,2024-12-20,11,1,8006977695.363617,Pentair,Industrials
+PEP,2024-12-20,11,1,57328823267.15393,PepsiCo,Consumer Staples
+PFE,2024-12-20,11,3,69892328753.01266,Pfizer,Health Care
+PCG,2024-12-03,28,4,17358536269.314384,PG&E Corporation,Utilities
+PM,2024-12-20,11,4,38590880125.289154,Philip Morris International,Consumer Staples
+PSX,2024-12-20,11,2,19332964983.158875,Phillips 66,Energy
+PNW,2024-11-15,46,2,6676606931.984711,Pinnacle West Capital,Utilities
+PNC,2024-12-20,11,2,22146501489.292908,PNC Financial Services,Financials
+PPG,2024-12-05,26,3,12890817534.223938,PPG Industries,Materials
+PPL,2024-12-20,11,3,8851099913.75351,PPL Corporation,Utilities
+PFG,2024-12-20,11,3,6085791780.836487,Principal Financial Group,Financials
+PG,2024-12-20,11,2,69251288295.95337,Procter & Gamble,Consumer Staples
+PGR,2024-11-25,36,1,36043606071.98181,Progressive Corporation,Financials
+PLD,2024-12-20,11,2,27247694667.327118,Prologis,Real Estate
+PRU,2024-12-20,11,3,10763237835.570526,Prudential Financial,Financials
+PTC,2024-12-20,11,4,8541469679.431152,PTC Inc.,Information Technology
+PEG,2024-12-20,11,3,12805918625.546265,Public Service Enterprise Group,Utilities
+PSA,2024-12-20,11,4,14194395215.472412,Public Storage,Real Estate
+PHM,2024-12-20,11,5,13755732584.523773,PulteGroup,Consumer Discretionary
+QCOM,2024-12-20,11,3,79446516439.56604,Qualcomm,Information Technology
+PWR,2024-12-20,11,3,17142933504.02832,Quanta Services,Industrials
+DGX,2024-11-15,46,3,7775337084.693909,Quest Diagnostics,Health Care
+RL,2024-12-20,11,3,8344928589.894104,Ralph Lauren Corporation,Consumer Discretionary
+RJF,2024-12-20,11,4,11289345744.911194,Raymond James Financial,Financials
+O,2024-12-20,11,3,16921864456.346512,Realty Income,Real Estate
+REG,2024-12-20,11,4,4740826666.556549,Regency Centers,Real Estate
+REGN,2024-12-20,11,3,40060189750.07324,Regeneron Pharmaceuticals,Health Care
+RF,2024-12-20,11,2,11590314927.5383,Regions Financial Corporation,Financials
+RSG,2024-12-20,11,4,11885250136.55243,Republic Services,Industrials
+RMD,2024-12-20,11,3,13013176759.526062,ResMed,Health Care
+RVTY,2024-12-20,11,3,6138196094.469452,Revvity,Health Care
+ROK,2024-12-20,11,4,14714087267.736816,Rockwell Automation,Industrials
+ROL,2024-12-20,11,3,4685313614.953232,"Rollins, Inc.",Industrials
+ROP,2024-12-20,11,2,16884299752.490234,Roper Technologies,Information Technology
+ROST,2024-11-22,39,2,23703106066.412354,Ross Stores,Consumer Discretionary
+RCL,2024-12-20,11,2,25227243317.521667,Royal Caribbean Group,Consumer Discretionary
+RTX,2024-12-20,11,2,32945100334.957123,RTX Corporation,Industrials
+SPGI,2024-12-20,11,1,36596854310.0275,S&P Global,Financials
+CRM,2024-12-04,27,3,115873836890.09705,Salesforce,Information Technology
+SBAC,2024-12-20,11,4,12191378443.669128,SBA Communications,Real Estate
+SLB,2024-12-20,11,2,29525227724.53537,Schlumberger,Energy
+STX,2024-12-20,11,5,14715848892.967987,Seagate Technology,Information Technology
+SRE,2024-12-26,5,3,17131842831.4888,Sempra,Utilities
+NOW,2024-10-24,68,1,75238614101.37177,ServiceNow,Information Technology
+SHW,2024-11-07,54,4,41974272055.596924,Sherwin-Williams,Materials
+SPG,2024-12-20,11,2,14315556870.118713,Simon Property Group,Real Estate
+SKYD,2024-11-25,36,4,5903638483.5989,Skydance,Communication Services
+SWKS,2024-12-20,11,4,12520125167.111206,Skyworks Solutions,Information Technology
+SJM,2024-11-26,35,4,7557593272.223663,J.M. Smucker Company (The),Consumer Staples
+SNA,2024-12-20,11,4,8377072813.781738,Snap-on,Industrials
+SO,2024-10-31,61,1,21242121310.04715,Southern Company,Utilities
+LUV,2024-12-20,11,2,13078523585.38971,Southwest Airlines,Industrials
+SWK,2024-12-20,11,3,9160711506.733704,Stanley Black & Decker,Industrials
+SBUX,2024-12-20,11,3,45749578656.91757,Starbucks,Consumer Discretionary
+STT,2024-12-20,11,3,12303611961.026001,State Street Corporation,Financials
+STLD,2024-12-20,11,3,10989284556.236267,Steel Dynamics,Materials
+STE,2024-12-20,11,5,7852885348.146057,Steris,Health Care
+SYK,2024-12-20,11,4,27373835998.623657,Stryker Corporation,Health Care
+SMCI,2024-12-02,29,5,167673959090.13007,Supermicro,Information Technology
+SYF,2024-12-20,11,2,13557771268.824387,Synchrony Financial,Financials
+SNPS,2024-12-06,25,3,33225581329.77295,Synopsys,Information Technology
+SYY,2024-12-20,11,3,13650908801.605988,Sysco,Consumer Staples
+TMUS,2024-12-20,11,4,49512624677.0813,T-Mobile US,Communication Services
+TROW,2024-12-20,11,3,9401258754.097748,T. Rowe Price,Financials
+TTWO,2024-12-20,11,3,14926303831.365967,Take-Two Interactive,Communication Services
+TPR,2024-12-20,11,5,15456788791.430664,"Tapestry, Inc.",Consumer Discretionary
+TRGP,2024-12-20,11,2,18888942345.93506,Targa Resources,Energy
+TGT,2024-11-21,40,4,51368825218.183136,Target Corporation,Consumer Staples
+TEL,2024-12-20,11,2,13596446729.048157,TE Connectivity,Information Technology
+TDY,2024-12-20,11,3,6858567305.981445,Teledyne Technologies,Information Technology
+TER,2024-12-20,11,2,16590939730.334473,Teradyne,Information Technology
+TSLA,2024-11-11,50,5,1847697379221.8428,"Tesla, Inc.",Consumer Discretionary
+TXN,2024-10-23,69,1,66508605136.294556,Texas Instruments,Information Technology
+TPL,2024-11-25,36,5,19330049126.77002,Texas Pacific Land Corporation,Energy
+TXT,2024-12-20,11,3,5675467018.95752,Textron,Industrials
+TMO,2024-11-19,42,3,57106712489.86206,Thermo Fisher Scientific,Health Care
+TJX,2024-12-20,11,2,36038730519.618225,TJX Companies,Consumer Discretionary
+TKO,2024-12-05,26,4,7236815207.434845,TKO Group Holdings,Communication Services
+TSCO,2024-12-20,11,3,17121467260.343552,Tractor Supply,Consumer Discretionary
+TT,2024-12-20,11,3,27260774399.04785,Trane Technologies,Industrials
+TDG,2024-11-21,40,5,21124776962.353516,TransDigm Group,Industrials
+TRV,2024-11-25,36,2,18958685100.473022,Travelers Companies (The),Financials
+TRMB,2024-12-20,11,2,4948593938.5837555,Trimble Inc.,Information Technology
+TFC,2024-11-06,55,2,21752116765.17868,Truist Financial,Financials
+TWLO,2024-12-20,11,4,15207726397.789001,Twilio,Information Technology
+TYL,2024-11-25,36,2,9526735691.19873,Tyler Technologies,Information Technology
+TSN,2024-12-20,11,2,8016556431.951523,Tyson Foods,Consumer Staples
+USB,2024-12-20,11,4,23154464158.021927,U.S. Bancorp,Financials
+UBER,2024-12-11,20,5,97586173611.19232,Uber,Industrials
+UDR,2024-12-20,11,2,4989051058.182144,"UDR, Inc.",Real Estate
+ULTA,2024-12-06,25,3,23757531071.18225,Ulta Beauty,Consumer Discretionary
+UNP,2024-12-20,11,3,36067995633.47931,Union Pacific Corporation,Industrials
+UAL,2024-12-20,11,2,32365099487.779617,United Airlines Holdings,Industrials
+UPS,2024-12-20,11,2,31719832313.442993,United Parcel Service,Industrials
+URI,2024-12-20,11,3,25749107811.895752,United Rentals,Industrials
+UNH,2024-12-17,14,7,151308285131.43616,UnitedHealth Group,Health Care
+UHS,2024-12-19,12,1,8958051853.279114,Universal Health Services,Health Care
+VLO,2024-12-20,11,1,20636007245.430756,Valero Energy,Energy
+VEEV,2024-12-06,25,5,14636085479.71344,Veeva Systems,Health Care
+VTR,2024-12-20,11,3,9773038496.338654,Ventas,Real Estate
+VRSN,2024-12-20,11,2,7259615702.973938,Verisign,Information Technology
+VRSK,2024-12-20,11,2,10884997614.727783,Verisk Analytics,Industrials
+VZ,2024-12-20,11,2,43426831560.50987,Verizon,Communication Services
+VRTX,2024-12-20,11,4,39330710299.072266,Vertex Pharmaceuticals,Health Care
+VRT,2024-11-19,42,2,46859127905.63202,Vertiv,Industrials
+VTRS,2024-12-20,11,3,5653854746.288967,Viatris,Health Care
+VICI,2024-12-20,11,4,8883842395.220375,Vici Properties,Real Estate
+V,2024-12-20,11,2,109008670568.07251,Visa Inc.,Financials
+VST,2024-11-07,54,1,50269912605.2742,Vistra Corp.,Utilities
+VMRK,2024-12-20,11,2,6378170613.330841,Vivmark Residential,Real Estate
+VMC,2024-12-20,11,4,13772601398.616028,Vulcan Materials Company,Materials
+WRB,2024-12-20,11,2,5864965030.33905,W. R. Berkley Corporation,Financials
+GWW,2024-12-20,11,3,15895075475.585938,W. W. Grainger,Industrials
+WAB,2024-12-20,11,5,11987020167.468262,Wabtec,Industrials
+WMT,2024-12-20,11,3,82924426303.78876,Walmart,Consumer Staples
+DIS,2024-12-20,11,4,60183441349.352264,Walt Disney Company (The),Communication Services
+WM,2024-12-20,11,4,19610949295.869446,Waste Management,Industrials
+WAT,2024-12-20,11,3,10757122448.294067,Waters Corporation,Health Care
+WEC,2024-08-02,151,0,10816892619.779968,WEC Energy Group,Utilities
+WFC,2024-12-20,11,3,72701941304.79965,Wells Fargo,Financials
+WELL,2024-12-20,11,3,21050859938.455963,Welltower,Real Estate
+WST,2024-12-20,11,5,12244915483.477783,West Pharmaceutical Services,Health Care
+WDC,2024-12-20,11,6,21158529237.627007,Western Digital,Information Technology
+WY,2024-12-20,11,3,6340870030.560684,Weyerhaeuser,Real Estate
+WSM,2024-12-20,11,4,20004031743.937683,"Williams-Sonoma, Inc.",Consumer Discretionary
+WMB,2024-12-20,11,2,21345831811.64894,Williams Companies,Energy
+WTW,2024-12-20,11,2,12690754705.044556,Willis Towers Watson,Financials
+WDAY,2024-12-20,11,5,51704055605.05371,"Workday, Inc.",Information Technology
+WYNN,2024-11-14,47,2,13738338674.071503,Wynn Resorts,Consumer Discretionary
+XEL,2024-12-20,11,7,15041830681.437683,Xcel Energy,Utilities
+XYL,2024-11-25,36,3,10176788895.426178,Xylem Inc.,Industrials
+YUM,2024-11-05,56,1,13394919127.186584,Yum! Brands,Consumer Discretionary
+ZBRA,2024-12-20,11,4,8326926737.359619,Zebra Technologies,Information Technology
+ZBH,2024-12-20,11,2,9609457568.318176,Zimmer Biomet,Health Care
+ZTS,2024-12-20,11,4,25329254124.917603,Zoetis,Health Care

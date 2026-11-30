@@ -1,0 +1,6 @@
+,Raw Skew,Skew After log1p,Decision,Reason
+Mean_Weekly_Return,0.8675159939706393,0.8508103382614157,Keep original,"Keep: low skew, preserve return values"
+Beta,1.1036493549605142,0.14727828402181123,Keep original,Keep: beta = 1 is a useful reference
+Recency,3.645784052628137,1.5832014581917597,Apply log1p,"log1p: strong skew, reduced by log"
+Frequency,0.4247346184764164,-0.9283675406882139,Keep original,"Keep: low skew, log makes it worse"
+Monetary,11.683796873806312,1.0790573618432242,Apply log1p,log1p: required by coursework

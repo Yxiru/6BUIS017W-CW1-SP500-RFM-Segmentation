@@ -1,0 +1,21 @@
+KMeans_Risk_Name,KMeans_RFM_Name,Count,Row %
+Defensive,Frequent surge,53,26.237623762376238
+Defensive,High value,34,16.831683168316832
+Defensive,Low activity,82,40.5940594059406
+Defensive,Quiet,33,16.33663366336634
+Defensive,Total,202,100.0
+"High return, high beta",Frequent surge,26,21.84873949579832
+"High return, high beta",High value,28,23.52941176470588
+"High return, high beta",Low activity,38,31.932773109243694
+"High return, high beta",Quiet,27,22.689075630252102
+"High return, high beta",Total,119,100.0
+"Market beta, low return",Frequent surge,41,24.848484848484848
+"Market beta, low return",High value,20,12.121212121212121
+"Market beta, low return",Low activity,74,44.84848484848485
+"Market beta, low return",Quiet,30,18.181818181818183
+"Market beta, low return",Total,165,100.0
+Total,Frequent surge,120,24.691358024691358
+Total,High value,82,16.872427983539097
+Total,Low activity,194,39.91769547325103
+Total,Quiet,90,18.51851851851852
+Total,Total,486,100.0

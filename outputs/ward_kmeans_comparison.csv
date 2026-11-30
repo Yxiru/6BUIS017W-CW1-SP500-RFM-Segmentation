@@ -1,0 +1,3 @@
+Dataset,Shares,Ward k,K-Means k,Ward Silhouette,K-Means Silhouette,Ward Negative Silhouettes,K-Means Negative Silhouettes,ARI
+Risk and Return,486,3,3,0.27383350521256317,0.3289068246673494,60,6,0.5163858155007625
+RFM,486,3,4,0.3351698489725496,0.3617128520357316,20,5,0.4186170619340652
